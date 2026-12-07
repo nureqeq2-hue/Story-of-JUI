@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Story of JUI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09051b;color:#fff;font-family:"Noto Sans Bengali","Noto Sans",sans-serif}
+header{padding:18px 18px 12px;background:linear-gradient(135deg,#180a39,#40105d 55%,#170b39);border-bottom:1px solid #ff48c866}
+.brand{font-family:Georgia,serif;font-size:28px;font-weight:bold;color:#fff}.brand b{color:#ff65d5}.sub{color:#ffd94d;font-style:italic;margin-top:3px}
+.hero{margin:14px;border-radius:20px;overflow:hidden;position:relative;border:1px solid #ff4fd8;box-shadow:0 0 18px #f04ac766}
+.hero img{width:100%;height:190px;object-fit:cover;display:block}.heroText{position:absolute;bottom:0;left:0;right:0;padding:28px 15px 13px;background:linear-gradient(transparent,#09051beF)}
+.heroText h2{margin:0;font-size:21px;text-shadow:0 2px 5px #000}.heroText p{margin:4px 0 0;color:#ffe0f7;font-size:13px}
+main{padding:0 14px 88px}.menu{display:grid;gap:10px}.tile{width:100%;text-align:left;color:white;border:1px solid #a448ff;border-radius:16px;padding:13px 14px;background:linear-gradient(110deg,#21104b,#111a49);display:flex;align-items:center;gap:13px;font-size:16px;box-shadow:0 4px 14px #0006}
+.tile .ico{font-size:26px;width:34px;text-align:center}.tile small{display:block;color:#d7c8f5;font-size:12px;margin-top:3px}
+.panel{display:none;margin-top:16px;border:1px solid #8d3ce7;border-radius:18px;padding:15px;background:#120d2b}
+.panel.active{display:block}.panel h2{margin:0 0 12px;color:#ffb9ee}.panel p{line-height:1.8;color:#eee}
+video,audio{width:100%;margin:10px 0;border-radius:12px}video{background:#000}
+.cover{width:100%;border-radius:13px;display:block;margin:8px 0}
+.chapter{padding:12px 0;border-bottom:1px solid #ffffff22}.chapter h3{color:#ffcf61;margin:0 0 5px}.chapter p{margin:0;line-height:1.85;font-size:14px}
+input{width:100%;padding:13px;border-radius:12px;border:1px solid #b45bff;background:#0b0820;color:white;font-size:15px}
+.answer{margin-top:12px;background:#211343;padding:12px;border-radius:12px;line-height:1.7}
+nav{position:fixed;bottom:0;left:0;right:0;background:#100a25;border-top:1px solid #6932a7;display:flex;justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom));}
+nav button{border:0;background:none;color:#e8d9ff;font-size:11px}nav span{display:block;font-size:20px;margin-bottom:3px}
+.note{font-size:12px;color:#bcaed6}.back{border:0;color:#ffe1fa;background:#4a1b70;border-radius:10px;padding:8px 12px;margin-bottom:10px}
+</style></head><body>
+<header><div class="brand">♛ Story of <b>JUI</b> ♡</div><div class="sub">Memory Album ❤️</div></header>
+<section class="hero"><img src="school_memory.png"><div class="heroText"><h2>Some Memories Never Fade...</h2><p>একটি গল্প — বন্ধুত্ব, অভিমান ও স্মৃতির দিনগুলো</p></div></section>
+<main>
+<div id="home" class="menu">
+<button class="tile" onclick="show('watch')"><span class="ico">🎬</span><span><b>Watch Story Video</b><small>জুঁইয়ের সম্পূর্ণ গল্প দেখুন ও শুনুন</small></span></button>
+<button class="tile" onclick="show('read')"><span class="ico">📖</span><span><b>Read the Story</b><small>অধ্যায় ধরে গল্প পড়ুন</small></span></button>
+<button class="tile" onclick="show('listen')"><span class="ico">🎧</span><span><b>Listen Audio</b><small>গল্পের অডিও শুনুন</small></span></button>
+<button class="tile" onclick="show('ask')"><span class="ico">🤖</span><span><b>Ask JUI</b><small>গল্পের তথ্য থেকে প্রশ্ন করুন</small></span></button>
+<button class="tile" onclick="show('about')"><span class="ico">⭐</span><span><b>About the Story</b><small>গল্প, স্মৃতি ও কিছু কথা</small></span></button>
+<button class="tile" onclick="shareApp()"><span class="ico">💗</span><span><b>Share & Support</b><small>অ্যাপটি শেয়ার করুন</small></span></button>
+</div>
+<section id="watch" class="panel"><button class="back" onclick="show('home')">← Home</button><h2>🎬 Watch Story Video</h2><img class="cover" src="school_memory.png"><video controls playsinline preload="metadata" poster="school_memory.png"><source src="Story_of_JUI_YouTube_Style_Audio.mp4" type="video/mp4"></video><p class="note">ভিডিওতে গল্পের অডিও, স্থির স্মৃতিময় ছবি ও চলমান অডিও ওয়েভফর্ম রয়েছে।</p></section>
+<section id="read" class="panel"><button class="back" onclick="show('home')">← Home</button><h2>📖 জুঁইয়ের গল্প</h2>
+<div class="chapter"><h3>১. নতুন স্কুল, নতুন মানুষ</h3><p>আমার স্কুলজীবনের গল্প শুরু ষষ্ঠ শ্রেণি থেকে। নতুন স্কুল, নতুন মানুষ—সবকিছুই ছিল অন্যরকম। ধীরে ধীরে কিছু নতুন বান্ধবী হলো। কারও সঙ্গে পরিচয়, কারও সঙ্গে ঘনিষ্ঠতা; এভাবেই শুরু হলো নতুন এক অধ্যায়।</p></div>
+<div class="chapter"><h3>২. কিছু সম্পর্ক, কিছু না-বলা কথা</h3><p>সময় গড়ানোর সঙ্গে সঙ্গে কিছু মানুষ খুব কাছের হয়ে উঠেছিল। আবার কিছু সম্পর্কের স্মৃতি আজও প্রশ্ন হয়ে রয়ে গেছে। কিছু কথা অজানাই ভালো—সব অভিজ্ঞতার কারণ ব্যাখ্যা করা যায় না।</p></div>
+<div class="chapter"><h3>৩. ছয়-সাতজনের ছোট্ট গ্রুপ</h3><p>আমাদের ক্লাসে ছয়-সাতজনের একটি গ্রুপ ছিল, যেখানে ছেলে ও মেয়ে—দুই-ই ছিল। প্রথমে মনে হতো ছেলেরা মেয়েদের সঙ্গে মেশে না। কিন্তু সেই গ্রুপে যুক্ত হওয়ার পর বুঝলাম, কিছু মানুষ সত্যিই বন্ধুর মতো পাশে থাকতে জানে।</p></div>
+<div class="chapter"><h3>৪. যে বন্ধুটিকে বুঝতে দেরি হয়েছিল</h3><p>গ্রুপের একজন আমাকে কিছু বোঝানোর চেষ্টা করত। তখন তার কথাগুলোকে মজা ভেবে উড়িয়ে দিতাম। পরে বুঝতে পারি, আমার প্রতি তার বিশেষ অনুভূতি ছিল। কিন্তু বুঝতে বুঝতে অনেক দেরি হয়ে যায়। তার নাম অজানাই থাকুক।</p></div>
+<div class="chapter"><h3>৫. দশম শ্রেণি—সবচেয়ে সুন্দর অধ্যায়</h3><p>প্রথম থেকে নবম শ্রেণি পর্যন্ত সময় ভালোভাবেই কেটেছে, কিন্তু দশম শ্রেণি ছিল বিশেষ সুন্দর। বিদায়ের সময় যত কাছে এসেছে, কিছু মানুষকে তত বেশি আপন মনে হয়েছে। ছয়জনের বন্ধুত্বের সেই দিনগুলো আজও স্মৃতিতে রয়ে গেছে।</p></div>
+<div class="chapter"><h3>৬. কঠিন সময়ে পাশে থাকা</h3><p>একসময় কিছু সম্পর্ক থেকে কষ্ট পেয়েছি। যাদের কাছ থেকে সমর্থন আশা করেছিলাম, তাদের সবাইকে পাশে পাইনি। কিন্তু সেই ছয়জনের একজন কঠিন সময়ে আমার পাশে ছিল। তার সেই সমর্থন আমি কখনো ভুলব না।</p></div>
+<div class="chapter"><h3>৭. ফিরে পাওয়া বন্ধুত্ব</h3><p>একসময় সবার সঙ্গে কথা বলা বন্ধ করে দিয়েছিলাম। পরে মনে হলো, কঠিন সময়ে যে পাশে ছিল, তার কথা ভুলে থাকা যায় না। আবার কথা শুরু হলো। মানুষ আমাদের বন্ধুত্বকে অন্যভাবে দেখলেও আমরা নিজেদের ভালো বন্ধু হিসেবেই জানতাম। ভুল বোঝাবুঝি হলে কথা বলে মিটিয়ে নেওয়ার চেষ্টা করতাম।</p></div>
+<div class="chapter"><h3>৮. আজকের দূরত্ব, গতকালের স্মৃতি</h3><p>এখন অনেকের সঙ্গেই যোগাযোগ নেই। তবু একসময় তারা আমার জীবনের সুন্দর অধ্যায় ছিল। সেই দিনগুলো অতীত হয়ে গেছে, কিন্তু স্মৃতিগুলো রয়ে গেছে।</p></div>
+<div class="chapter"><h3>শেষ কথা</h3><p>যে বন্ধু আমার কঠিন সময়ে পাশে ছিল, তাকে ধন্যবাদ দিয়ে ছোট করতে চাই না। তার সমর্থন আমার কাছে অনেক মূল্যবান। জীবনের কিছু অধ্যায় শেষ হয়ে যায়, কিন্তু কিছু মানুষের পাশে থাকার স্মৃতি থেকে যায়।</p></div>
+</section>
+<section id="listen" class="panel"><button class="back" onclick="show('home')">← Home</button><h2>🎧 Listen Audio</h2><img class="cover" src="school_memory.png"><audio controls preload="metadata"><source src="Story_of_JUI_Audio.mp3" type="audio/mpeg"></audio><p class="note">হেডফোন ব্যবহার করলে আরও ভালোভাবে শুনতে পারবে।</p></section>
+<section id="ask" class="panel"><button class="back" onclick="show('home')">← Home</button><h2>🤖 Ask JUI</h2><p>জুঁইয়ের গল্প সম্পর্কে প্রশ্ন লিখুন। উত্তরগুলো বর্তমানে গল্পে থাকা তথ্যের ভিত্তিতে দেওয়া হবে।</p><input id="q" placeholder="যেমন: জুঁইয়ের সবচেয়ে সুন্দর ক্লাস কোনটি ছিল?"><button class="tile" style="margin-top:10px" onclick="answer()">প্রশ্নের উত্তর দেখুন</button><div id="ans" class="answer">গল্পের বাইরে কোনো তথ্য জানা নেই—এমন হলে সেটি স্পষ্ট করে জানানো হবে।</div><p class="note">নোট: এটি প্রাথমিক অফলাইন প্রশ্নোত্তর। প্রকৃত অনলাইন AI সংযোগ পরবর্তী সংস্করণে আলাদাভাবে যুক্ত করতে হবে।</p></section>
+<section id="about" class="panel"><button class="back" onclick="show('home')">← Home</button><h2>⭐ About the Story</h2><p>“জুঁইয়ের গল্প — বন্ধুত্ব, অভিমান ও স্মৃতির দিনগুলো” একটি ব্যক্তিগত স্কুলজীবনের স্মৃতিচারণ। এখানে নতুন স্কুল, বন্ধুত্ব, ভুল বোঝাবুঝি, কঠিন সময় এবং পাশে থাকা একজন বন্ধুর কথা বলা হয়েছে।</p><p class="note">Creator: JUI</p></section>
+</main>
+<nav><button onclick="show('home')"><span>⌂</span>Home</button><button onclick="show('watch')"><span>▣</span>Video</button><button onclick="show('read')"><span>▤</span>Book</button><button onclick="show('listen')"><span>♫</span>Audio</button><button onclick="show('ask')"><span>♡</span>Ask</button></nav>
+<script>
+function show(id){document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));document.getElementById('home').style.display=id==='home'?'grid':'none';if(id!=='home')document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+function shareApp(){if(navigator.share){navigator.share({title:'Story of JUI',text:'Story of JUI — Memory Album'}).catch(()=>{})}else{alert('অ্যাপটি ইনস্টল করার পর শেয়ার লিংক এখানে যোগ করা যাবে।')}}
+function answer(){let q=(document.getElementById('q').value||'').toLowerCase(),a='এই বিষয়ে গল্পে নির্দিষ্ট তথ্য নেই।';if(q.includes('কোন')&& (q.includes('ক্লাস')||q.includes('শ্রেণি'))&& (q.includes('সুন্দর')||q.includes('ভালো')))a='জুঁইয়ের গল্প অনুযায়ী দশম শ্রেণি ছিল সবচেয়ে সুন্দর।';else if(q.includes('গ্রুপ')||q.includes('বন্ধু'))a='জুঁইয়ের ক্লাসে ছেলে-মেয়ে মিলিয়ে ছয়জনের একটি ঘনিষ্ঠ বন্ধুত্বের গ্রুপ ছিল।';else if(q.includes('পাশে')||q.includes('সাপোর্ট'))a='জুঁইয়ের কঠিন সময়ে গ্রুপের একজন বন্ধু পাশে ছিল। তার নাম গল্পে প্রকাশ করা হয়নি।';else if(q.includes('নাম'))a='সেই বন্ধুর নাম ইচ্ছাকৃতভাবে অজানা রাখা হয়েছে।';document.getElementById('ans').textContent=a}
+</script></body></html>
